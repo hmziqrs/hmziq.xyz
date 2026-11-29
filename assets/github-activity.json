@@ -10,6 +10,31 @@
   },
   "recentActivity": [
     {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/zeroclaw",
+      "createdAt": "2026-11-27T06:52:19Z",
+      "action": "created branch",
+      "message": "fix/discord-listener-transport-retry"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/share",
+      "createdAt": "2026-11-26T06:31:47Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/microphone",
+      "createdAt": "2026-11-26T06:31:18Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/native-deps",
+      "createdAt": "2026-11-26T06:10:15Z",
+      "message": "Pushed commits"
+    },
+    {
       "type": "PushEvent",
       "repo": "SuperNSH/native-deps",
       "createdAt": "2026-11-26T06:08:45Z",
@@ -43,30 +68,6 @@
       "type": "PushEvent",
       "repo": "SuperNSH/biometrics",
       "createdAt": "2026-11-26T06:30:47Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/purchases",
-      "createdAt": "2026-11-26T06:31:32Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/permissions",
-      "createdAt": "2026-11-26T06:31:29Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/native-deps",
-      "createdAt": "2026-11-26T06:10:13Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/text-to-speech",
-      "createdAt": "2026-11-26T06:31:54Z",
       "message": "Pushed commits"
     }
   ],
@@ -182,49 +183,10 @@
     }
   ],
   "contributions": {
-    "totalContributions": 10272,
+    "totalContributions": 10284,
     "calendar": {
-      "totalContributions": 10272,
+      "totalContributions": 10284,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "contributionCount": 36,
-              "date": "2025-11-23",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 48,
-              "date": "2025-11-24",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 68,
-              "date": "2025-11-25",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 4,
-              "date": "2025-11-26",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 33,
-              "date": "2025-11-27",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 2,
-              "date": "2025-11-28",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-29",
-              "color": "#ebedf0"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -2071,7 +2033,7 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 27,
+              "contributionCount": 28,
               "date": "2026-10-27",
               "color": "#9be9a8"
             },
@@ -2110,7 +2072,7 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 72,
+              "contributionCount": 75,
               "date": "2026-11-03",
               "color": "#9be9a8"
             },
@@ -2247,8 +2209,17 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 8,
               "date": "2026-11-28",
+              "color": "#9be9a8"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2026-11-29",
               "color": "#ebedf0"
             }
           ]
@@ -2256,5 +2227,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-11-28T05:24:28.345Z"
+  "lastUpdated": "2026-11-29T04:27:36.793Z"
 }
