@@ -5,10 +5,43 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/6891214?v=4",
     "bio": null,
     "followers": 105,
-    "publicRepos": 87,
+    "publicRepos": 88,
     "profileUrl": "https://github.com/hmziqrs"
   },
   "recentActivity": [
+    {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/zeroclaw",
+      "createdAt": "2026-11-27T08:02:40Z",
+      "action": "created branch",
+      "message": "fix/models-set-context-window"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/zeroclaw",
+      "createdAt": "2026-11-27T14:09:24Z",
+      "action": "created branch",
+      "message": "feat/discord-builtin-slash-commands"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/zeroclaw",
+      "createdAt": "2026-11-27T14:24:16Z",
+      "action": "created branch",
+      "message": "personal"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/zeroclaw",
+      "createdAt": "2026-11-27T14:09:07Z",
+      "action": "created branch",
+      "message": "fix/discord-command-after-mention"
+    },
+    {
+      "type": "PullRequestReviewEvent",
+      "repo": "freeoxide/llmproxy",
+      "createdAt": "2026-11-29T06:30:09Z"
+    },
     {
       "type": "CreateEvent",
       "repo": "hmziqrs/zeroclaw",
@@ -39,39 +72,17 @@
       "repo": "SuperNSH/native-deps",
       "createdAt": "2026-11-26T06:08:45Z",
       "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/auth",
-      "createdAt": "2026-11-26T06:32:05Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/form",
-      "createdAt": "2026-11-26T06:31:08Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/camera",
-      "createdAt": "2026-11-26T06:30:51Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/ocr",
-      "createdAt": "2026-11-26T06:31:22Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/biometrics",
-      "createdAt": "2026-11-26T06:30:47Z",
-      "message": "Pushed commits"
     }
   ],
   "topRepositories": [
+    {
+      "name": "diff",
+      "description": "Frozen before/after showcase for the hmziq brand rewrite (diff.hmziq.rs)",
+      "language": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/hmziqrs/diff",
+      "topics": []
+    },
     {
       "name": "zeroclaw",
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
@@ -172,20 +183,12 @@
         "typescript",
         "xiaomi-mimo"
       ]
-    },
-    {
-      "name": "nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "stars": 0,
-      "url": "https://github.com/hmziqrs/nsh",
-      "topics": []
     }
   ],
   "contributions": {
-    "totalContributions": 10284,
+    "totalContributions": 10097,
     "calendar": {
-      "totalContributions": 10284,
+      "totalContributions": 10097,
       "weeks": [
         {
           "contributionDays": [
@@ -2218,14 +2221,19 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 0,
+              "contributionCount": 2,
               "date": "2026-11-29",
-              "color": "#ebedf0"
+              "color": "#9be9a8"
+            },
+            {
+              "contributionCount": 2,
+              "date": "2026-11-30",
+              "color": "#9be9a8"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-11-29T04:27:36.793Z"
+  "lastUpdated": "2026-11-30T04:57:55.356Z"
 }
