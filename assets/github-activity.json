@@ -10,68 +10,65 @@
   },
   "recentActivity": [
     {
+      "type": "PushEvent",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-01T09:54:08Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/hmziq.rs",
+      "createdAt": "2026-11-30T05:53:14Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/wake-lock",
+      "createdAt": "2026-12-01T09:04:10Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-01T06:04:22Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-01T03:38:31Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/wake-lock",
+      "createdAt": "2026-12-01T02:23:49Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "freeoxide/gpui-starter",
+      "createdAt": "2026-12-01T02:53:30Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/wake-lock",
+      "createdAt": "2026-12-01T02:35:15Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/blog",
+      "createdAt": "2026-11-28T16:42:41Z",
+      "message": "Pushed commits"
+    },
+    {
       "type": "CreateEvent",
       "repo": "hmziqrs/zeroclaw",
       "createdAt": "2026-11-27T08:02:40Z",
       "action": "created branch",
       "message": "fix/models-set-context-window"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "hmziqrs/zeroclaw",
-      "createdAt": "2026-11-27T14:09:24Z",
-      "action": "created branch",
-      "message": "feat/discord-builtin-slash-commands"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "hmziqrs/zeroclaw",
-      "createdAt": "2026-11-27T14:24:16Z",
-      "action": "created branch",
-      "message": "personal"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "hmziqrs/zeroclaw",
-      "createdAt": "2026-11-27T14:09:07Z",
-      "action": "created branch",
-      "message": "fix/discord-command-after-mention"
-    },
-    {
-      "type": "PullRequestReviewEvent",
-      "repo": "freeoxide/llmproxy",
-      "createdAt": "2026-11-29T06:30:09Z"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "hmziqrs/zeroclaw",
-      "createdAt": "2026-11-27T06:52:19Z",
-      "action": "created branch",
-      "message": "fix/discord-listener-transport-retry"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/share",
-      "createdAt": "2026-11-26T06:31:47Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/microphone",
-      "createdAt": "2026-11-26T06:31:18Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/native-deps",
-      "createdAt": "2026-11-26T06:10:15Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/native-deps",
-      "createdAt": "2026-11-26T06:08:45Z",
-      "message": "Pushed commits"
     }
   ],
   "topRepositories": [
@@ -186,9 +183,9 @@
     }
   ],
   "contributions": {
-    "totalContributions": 10097,
+    "totalContributions": 10168,
     "calendar": {
-      "totalContributions": 10097,
+      "totalContributions": 10168,
       "weeks": [
         {
           "contributionDays": [
@@ -2202,7 +2199,7 @@
               "color": "#40c463"
             },
             {
-              "contributionCount": 32,
+              "contributionCount": 37,
               "date": "2026-11-26",
               "color": "#9be9a8"
             },
@@ -2226,8 +2223,13 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 2,
+              "contributionCount": 14,
               "date": "2026-11-30",
+              "color": "#9be9a8"
+            },
+            {
+              "contributionCount": 54,
+              "date": "2026-12-01",
               "color": "#9be9a8"
             }
           ]
@@ -2235,5 +2237,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-11-30T04:57:55.356Z"
+  "lastUpdated": "2026-12-01T12:52:07.872Z"
 }
