@@ -11,60 +11,76 @@
   "recentActivity": [
     {
       "type": "PushEvent",
-      "repo": "hmziqlabs/brand-bench",
-      "createdAt": "2026-12-06T18:09:19Z",
+      "repo": "SuperNSH/logging",
+      "createdAt": "2026-12-07T21:05:19Z",
       "message": "Pushed commits"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "longbridge/nsh",
+      "createdAt": "2026-12-08T08:46:18Z",
+      "action": "merged"
     },
     {
       "type": "PushEvent",
-      "repo": "hmziqlabs/brand-bench",
-      "createdAt": "2026-12-06T18:04:53Z",
+      "repo": "SuperNSH/background",
+      "createdAt": "2026-12-07T20:56:35Z",
       "message": "Pushed commits"
     },
     {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/icons",
-      "createdAt": "2026-12-04T18:38:06Z"
+      "type": "CreateEvent",
+      "repo": "SuperNSH/permissions",
+      "createdAt": "2026-12-07T20:18:07Z",
+      "action": "created branch",
+      "message": "fix/audit-followup"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/share",
-      "createdAt": "2026-12-04T18:06:00Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/widgets",
-      "createdAt": "2026-12-04T18:05:59Z"
-    },
-    {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/query",
-      "createdAt": "2026-12-04T18:04:46Z"
-    },
-    {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/biometrics",
-      "createdAt": "2026-12-04T18:00:39Z"
-    },
-    {
-      "type": "DeleteEvent",
       "repo": "SuperNSH/form",
-      "createdAt": "2026-12-04T18:13:46Z"
-    },
-    {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/starter",
-      "createdAt": "2026-12-04T18:06:43Z"
+      "createdAt": "2026-12-07T19:55:09Z",
+      "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-04T18:06:20Z",
+      "repo": "SuperNSH/permissions",
+      "createdAt": "2026-12-07T20:27:50Z",
       "message": "Pushed commits"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/text-to-speech",
+      "createdAt": "2026-12-07T19:49:14Z",
+      "action": "created branch",
+      "message": "feat/unified-root-layout"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "longbridge/nsh",
+      "createdAt": "2026-12-08T07:26:21Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "longbridge/nsh",
+      "createdAt": "2026-12-08T07:26:18Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "longbridge/nsh",
+      "createdAt": "2026-12-08T07:26:15Z",
+      "action": "opened"
     }
   ],
   "topRepositories": [
+    {
+      "name": "brand",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "url": "https://github.com/hmziqrs/brand",
+      "topics": []
+    },
     {
       "name": "blog",
       "description": "blog",
@@ -120,38 +136,12 @@
         "svelte5",
         "sveltekit"
       ]
-    },
-    {
-      "name": "flutter-ui-designs",
-      "description": "Collection of UI designs built with Flutter, runs on any platform: mobile, web & desktop.",
-      "language": "Dart",
-      "stars": 331,
-      "url": "https://github.com/hmziqrs/flutter-ui-designs",
-      "topics": [
-        "animations",
-        "cross-platform",
-        "dart",
-        "desktop-app",
-        "flutter",
-        "flutter-animations",
-        "flutter-app",
-        "flutter-apps",
-        "flutter-design",
-        "flutter-desktop",
-        "flutter-examples",
-        "flutter-web",
-        "offline-first",
-        "parallax",
-        "parallax-scrolling",
-        "ui-design",
-        "web-application"
-      ]
     }
   ],
   "contributions": {
-    "totalContributions": 10816,
+    "totalContributions": 11270,
     "calendar": {
-      "totalContributions": 10816,
+      "totalContributions": 11270,
       "weeks": [
         {
           "contributionDays": [
@@ -1021,7 +1011,7 @@
             {
               "contributionCount": 100,
               "date": "2026-05-11",
-              "color": "#40c463"
+              "color": "#9be9a8"
             },
             {
               "contributionCount": 304,
@@ -1036,12 +1026,12 @@
             {
               "contributionCount": 199,
               "date": "2026-05-14",
-              "color": "#30a14e"
+              "color": "#40c463"
             },
             {
               "contributionCount": 302,
               "date": "2026-05-15",
-              "color": "#216e39"
+              "color": "#30a14e"
             },
             {
               "contributionCount": 107,
@@ -1153,7 +1143,7 @@
             {
               "contributionCount": 99,
               "date": "2026-06-04",
-              "color": "#40c463"
+              "color": "#9be9a8"
             },
             {
               "contributionCount": 91,
@@ -1631,7 +1621,7 @@
             {
               "contributionCount": 101,
               "date": "2026-08-29",
-              "color": "#40c463"
+              "color": "#9be9a8"
             }
           ]
         },
@@ -1650,7 +1640,7 @@
             {
               "contributionCount": 100,
               "date": "2026-09-01",
-              "color": "#40c463"
+              "color": "#9be9a8"
             },
             {
               "contributionCount": 35,
@@ -1850,7 +1840,7 @@
             {
               "contributionCount": 101,
               "date": "2026-10-07",
-              "color": "#40c463"
+              "color": "#9be9a8"
             },
             {
               "contributionCount": 74,
@@ -1874,7 +1864,7 @@
             {
               "contributionCount": 100,
               "date": "2026-10-11",
-              "color": "#40c463"
+              "color": "#9be9a8"
             },
             {
               "contributionCount": 129,
@@ -2160,7 +2150,7 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 382,
+              "contributionCount": 405,
               "date": "2026-12-02",
               "color": "#216e39"
             },
@@ -2170,12 +2160,12 @@
               "color": "#40c463"
             },
             {
-              "contributionCount": 44,
+              "contributionCount": 51,
               "date": "2026-12-04",
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 84,
+              "contributionCount": 99,
               "date": "2026-12-05",
               "color": "#9be9a8"
             }
@@ -2184,19 +2174,24 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 7,
+              "contributionCount": 11,
               "date": "2026-12-06",
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 8,
               "date": "2026-12-07",
-              "color": "#ebedf0"
+              "color": "#9be9a8"
+            },
+            {
+              "contributionCount": 397,
+              "date": "2026-12-08",
+              "color": "#216e39"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-07T05:01:45.651Z"
+  "lastUpdated": "2026-12-08T08:56:11.961Z"
 }
