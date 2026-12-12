@@ -5,72 +5,90 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/6891214?v=4",
     "bio": null,
     "followers": 105,
-    "publicRepos": 88,
+    "publicRepos": 90,
     "profileUrl": "https://github.com/hmziqrs"
   },
   "recentActivity": [
     {
-      "type": "PushEvent",
-      "repo": "SuperNSH/starter",
-      "createdAt": "2026-12-10T22:18:31Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
+      "type": "PullRequestEvent",
       "repo": "SuperNSH/motion",
-      "createdAt": "2026-12-10T22:16:40Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/blog",
-      "createdAt": "2026-12-11T12:36:48Z",
+      "createdAt": "2026-12-12T12:32:52Z",
       "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/blog",
-      "createdAt": "2026-12-11T12:35:21Z",
-      "action": "opened"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T12:22:55Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T12:20:57Z",
-      "action": "opened"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T12:12:30Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T12:09:57Z",
-      "action": "opened"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/starter",
-      "createdAt": "2026-12-10T05:14:22Z",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-11T20:52:57Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/share",
-      "createdAt": "2026-12-10T05:02:01Z",
+      "repo": "freeoxide/llmproxy",
+      "createdAt": "2026-12-10T17:55:03Z",
       "message": "Pushed commits"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/motion",
+      "createdAt": "2026-12-12T11:53:51Z",
+      "action": "opened"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-11T19:07:23Z",
+      "action": "created branch",
+      "message": "feat/wgpu-30-headless-perf"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-10T22:27:12Z",
+      "action": "created branch",
+      "message": "fb/guards"
+    },
+    {
+      "type": "DeleteEvent",
+      "repo": "SuperNSH/skia",
+      "createdAt": "2026-12-11T18:54:07Z"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/skia",
+      "createdAt": "2026-12-11T18:53:57Z",
+      "action": "created branch",
+      "message": "perf/ganesh-views-and-hotpaths"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/nsh",
+      "createdAt": "2026-12-10T16:36:01Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "longbridge/nsh-showcases",
+      "createdAt": "2026-12-12T10:47:44Z",
+      "action": "opened"
     }
   ],
   "topRepositories": [
+    {
+      "name": "nsh-showcases",
+      "description": "NSH Showcases",
+      "language": null,
+      "stars": 0,
+      "url": "https://github.com/hmziqrs/nsh-showcases",
+      "topics": []
+    },
+    {
+      "name": "rust-skia",
+      "description": "Rust Bindings for the Skia Graphics Library",
+      "language": null,
+      "stars": 0,
+      "url": "https://github.com/hmziqrs/rust-skia",
+      "topics": []
+    },
     {
       "name": "brand",
       "description": "Design system, Svelte 5 and Astro component kits, brand linter, and starter templates for all hmziq projects.",
@@ -113,44 +131,12 @@
       "stars": 0,
       "url": "https://github.com/hmziqrs/diff",
       "topics": []
-    },
-    {
-      "name": "zeroclaw",
-      "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
-      "language": null,
-      "stars": 0,
-      "url": "https://github.com/hmziqrs/zeroclaw",
-      "topics": []
-    },
-    {
-      "name": "easyquran",
-      "description": null,
-      "language": "Rust",
-      "stars": 0,
-      "url": "https://github.com/hmziqrs/easyquran",
-      "topics": [
-        "axum",
-        "axum-server",
-        "quran",
-        "quran-app",
-        "quran-online",
-        "quran-search",
-        "quran-translation",
-        "quran-web",
-        "rust",
-        "rust-api",
-        "svelte",
-        "svelte-components",
-        "svelte-kit",
-        "svelte5",
-        "sveltekit"
-      ]
     }
   ],
   "contributions": {
-    "totalContributions": 12039,
+    "totalContributions": 12434,
     "calendar": {
-      "totalContributions": 12039,
+      "totalContributions": 12434,
       "weeks": [
         {
           "contributionDays": [
@@ -2208,8 +2194,13 @@
               "color": "#40c463"
             },
             {
-              "contributionCount": 199,
+              "contributionCount": 416,
               "date": "2026-12-11",
+              "color": "#30a14e"
+            },
+            {
+              "contributionCount": 178,
+              "date": "2026-12-12",
               "color": "#40c463"
             }
           ]
@@ -2217,5 +2208,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-11T12:41:22.925Z"
+  "lastUpdated": "2026-12-12T12:52:33.879Z"
 }
