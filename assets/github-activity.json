@@ -10,66 +10,64 @@
   },
   "recentActivity": [
     {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/motion",
-      "createdAt": "2026-12-12T12:32:52Z",
-      "action": "merged"
-    },
-    {
       "type": "PushEvent",
-      "repo": "SuperNSH/firebase",
-      "createdAt": "2026-12-11T20:52:57Z",
+      "repo": "hmziqrs/brand",
+      "createdAt": "2026-12-11T08:57:04Z",
       "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "freeoxide/llmproxy",
-      "createdAt": "2026-12-10T17:55:03Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/motion",
-      "createdAt": "2026-12-12T11:53:51Z",
-      "action": "opened"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-11T19:07:23Z",
-      "action": "created branch",
-      "message": "feat/wgpu-30-headless-perf"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/firebase",
-      "createdAt": "2026-12-10T22:27:12Z",
-      "action": "created branch",
-      "message": "fb/guards"
     },
     {
       "type": "DeleteEvent",
-      "repo": "SuperNSH/skia",
-      "createdAt": "2026-12-11T18:54:07Z"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/skia",
-      "createdAt": "2026-12-11T18:53:57Z",
-      "action": "created branch",
-      "message": "perf/ganesh-views-and-hotpaths"
+      "repo": "hmziqrs/brand",
+      "createdAt": "2026-12-11T08:54:58Z"
     },
     {
       "type": "PushEvent",
-      "repo": "hmziqrs/nsh",
-      "createdAt": "2026-12-10T16:36:01Z",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-12T09:03:56Z",
       "message": "Pushed commits"
     },
     {
-      "type": "PullRequestEvent",
-      "repo": "longbridge/nsh-showcases",
-      "createdAt": "2026-12-12T10:47:44Z",
-      "action": "opened"
+      "type": "PushEvent",
+      "repo": "SuperNSH/motion",
+      "createdAt": "2026-12-11T08:36:22Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-11T13:07:06Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "hmziqrs/nsh",
+      "createdAt": "2026-12-12T07:21:56Z",
+      "action": "created branch",
+      "message": "linux-raf-on-map"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-12T07:08:05Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/motion",
+      "createdAt": "2026-12-11T07:35:04Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "hmziqrs/blog",
+      "createdAt": "2026-12-12T06:53:48Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-11T12:51:02Z",
+      "message": "Pushed commits"
     }
   ],
   "topRepositories": [
@@ -134,49 +132,10 @@
     }
   ],
   "contributions": {
-    "totalContributions": 12434,
+    "totalContributions": 12535,
     "calendar": {
-      "totalContributions": 12434,
+      "totalContributions": 12535,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "contributionCount": 0,
-              "date": "2025-12-07",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-08",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 17,
-              "date": "2025-12-09",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-10",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 2,
-              "date": "2025-12-11",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 2,
-              "date": "2025-12-12",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 4,
-              "date": "2025-12-13",
-              "color": "#9be9a8"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -2199,14 +2158,23 @@
               "color": "#30a14e"
             },
             {
-              "contributionCount": 178,
+              "contributionCount": 247,
               "date": "2026-12-12",
               "color": "#40c463"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 32,
+              "date": "2026-12-13",
+              "color": "#9be9a8"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-12T12:52:33.879Z"
+  "lastUpdated": "2026-12-13T10:41:39.147Z"
 }
