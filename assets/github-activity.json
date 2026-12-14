@@ -11,63 +11,61 @@
   "recentActivity": [
     {
       "type": "PushEvent",
+      "repo": "hmziqrs/blog",
+      "createdAt": "2026-12-13T14:06:15Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
       "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T08:57:04Z",
+      "createdAt": "2026-12-13T17:54:36Z",
       "message": "Pushed commits"
     },
     {
       "type": "DeleteEvent",
       "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-11T08:54:58Z"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-12T09:03:56Z",
-      "message": "Pushed commits"
+      "createdAt": "2026-12-12T04:12:35Z"
     },
     {
       "type": "PushEvent",
       "repo": "SuperNSH/motion",
-      "createdAt": "2026-12-11T08:36:22Z",
+      "createdAt": "2026-12-13T04:40:47Z",
       "message": "Pushed commits"
     },
     {
-      "type": "PushEvent",
-      "repo": "SuperNSH/firebase",
-      "createdAt": "2026-12-11T13:07:06Z",
-      "message": "Pushed commits"
+      "type": "DeleteEvent",
+      "repo": "hmziqrs/brand",
+      "createdAt": "2026-12-12T03:18:29Z"
     },
     {
       "type": "CreateEvent",
-      "repo": "hmziqrs/nsh",
-      "createdAt": "2026-12-12T07:21:56Z",
-      "action": "created branch",
-      "message": "linux-raf-on-map"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/firebase",
-      "createdAt": "2026-12-12T07:08:05Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
       "repo": "SuperNSH/motion",
-      "createdAt": "2026-12-11T07:35:04Z",
+      "createdAt": "2026-12-13T03:31:46Z",
+      "action": "created branch",
+      "message": "perf/blur-layer-cache-gpu-blend"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "freeoxide/toride",
+      "createdAt": "2026-12-12T02:04:34Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "hmziqrs/blog",
-      "createdAt": "2026-12-12T06:53:48Z",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-13T09:02:06Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/firebase",
-      "createdAt": "2026-12-11T12:51:02Z",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-13T07:42:36Z",
       "message": "Pushed commits"
+    },
+    {
+      "type": "DeleteEvent",
+      "repo": "hmziqrs/easyquran",
+      "createdAt": "2026-12-13T05:50:05Z"
     }
   ],
   "topRepositories": [
@@ -132,9 +130,9 @@
     }
   ],
   "contributions": {
-    "totalContributions": 12535,
+    "totalContributions": 12528,
     "calendar": {
-      "totalContributions": 12535,
+      "totalContributions": 12528,
       "weeks": [
         {
           "contributionDays": [
@@ -2167,8 +2165,13 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 32,
+              "contributionCount": 40,
               "date": "2026-12-13",
+              "color": "#9be9a8"
+            },
+            {
+              "contributionCount": 10,
+              "date": "2026-12-14",
               "color": "#9be9a8"
             }
           ]
@@ -2176,5 +2179,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-13T10:41:39.147Z"
+  "lastUpdated": "2026-12-14T11:26:12.812Z"
 }
