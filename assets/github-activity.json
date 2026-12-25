@@ -11,62 +11,62 @@
   "recentActivity": [
     {
       "type": "PushEvent",
-      "repo": "freeoxide/gpui-starter",
-      "createdAt": "2026-12-23T21:23:31Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "hmziqrs/brand",
-      "createdAt": "2026-12-23T07:08:24Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/widgets",
-      "createdAt": "2026-12-23T21:07:15Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/wake-lock",
-      "createdAt": "2026-12-23T21:07:09Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/share",
-      "createdAt": "2026-12-23T21:06:57Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/microphone",
-      "createdAt": "2026-12-23T21:06:34Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/logging",
-      "createdAt": "2026-12-23T21:06:28Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
       "repo": "SuperNSH/query",
-      "createdAt": "2026-12-23T21:06:53Z",
+      "createdAt": "2026-12-23T19:21:20Z",
       "message": "Pushed commits"
     },
     {
-      "type": "PushEvent",
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/media-viewer",
+      "createdAt": "2026-12-25T03:43:29Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/logging",
+      "createdAt": "2026-12-25T03:43:23Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/purchases",
+      "createdAt": "2026-12-25T03:43:20Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/wake-lock",
+      "createdAt": "2026-12-25T03:43:16Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/presence",
+      "createdAt": "2026-12-25T03:43:15Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/text-to-speech",
+      "createdAt": "2026-12-25T03:43:10Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
       "repo": "SuperNSH/http",
-      "createdAt": "2026-12-23T21:06:16Z",
-      "message": "Pushed commits"
+      "createdAt": "2026-12-25T03:43:10Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/permissions",
+      "createdAt": "2026-12-25T03:43:09Z",
+      "action": "opened"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/deep-links",
-      "createdAt": "2026-12-23T21:06:07Z",
+      "repo": "SuperNSH/presence",
+      "createdAt": "2026-12-23T19:17:08Z",
       "message": "Pushed commits"
     }
   ],
@@ -132,9 +132,9 @@
     }
   ],
   "contributions": {
-    "totalContributions": 13471,
+    "totalContributions": 13692,
     "calendar": {
-      "totalContributions": 13471,
+      "totalContributions": 13692,
       "weeks": [
         {
           "contributionDays": [
@@ -2133,7 +2133,7 @@
               "color": "#40c463"
             },
             {
-              "contributionCount": 54,
+              "contributionCount": 56,
               "date": "2026-12-14",
               "color": "#9be9a8"
             },
@@ -2187,8 +2187,13 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 76,
+              "contributionCount": 196,
               "date": "2026-12-24",
+              "color": "#40c463"
+            },
+            {
+              "contributionCount": 99,
+              "date": "2026-12-25",
               "color": "#9be9a8"
             }
           ]
@@ -2196,5 +2201,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-24T03:59:51.097Z"
+  "lastUpdated": "2026-12-25T03:46:12.279Z"
 }
