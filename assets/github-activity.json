@@ -4,72 +4,70 @@
     "name": "hmziq",
     "avatarUrl": "https://avatars.githubusercontent.com/u/6891214?v=4",
     "bio": null,
-    "followers": 105,
+    "followers": 104,
     "publicRepos": 90,
     "profileUrl": "https://github.com/hmziqrs"
   },
   "recentActivity": [
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-25T17:43:58Z",
+      "repo": "SuperNSH/skia",
+      "createdAt": "2026-12-26T10:35:35Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "hmziqrs/vibekit",
-      "createdAt": "2026-12-24T19:05:06Z",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-26T17:22:55Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-26T09:55:50Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-26T08:17:08Z",
+      "action": "created branch",
+      "message": "perf/speedups-effort-m"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-26T00:30:53Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-26T00:14:08Z",
       "message": "Pushed commits"
     },
     {
       "type": "DeleteEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-24T23:02:05Z"
+      "repo": "SuperNSH/skia",
+      "createdAt": "2026-12-26T12:17:33Z"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-24T23:01:58Z",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-25T19:09:59Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/icon-generator",
-      "createdAt": "2026-12-25T06:49:40Z",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-25T19:02:07Z",
       "message": "Pushed commits"
     },
     {
-      "type": "PullRequestEvent",
+      "type": "PushEvent",
       "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T02:15:02Z",
-      "action": "merged"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-25T20:50:55Z",
-      "action": "created branch",
-      "message": "test/release-mac"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T01:01:21Z",
-      "action": "created branch",
-      "message": "fix/mac-encoder"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T01:01:23Z",
-      "action": "opened"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/biometrics",
-      "createdAt": "2026-12-25T05:35:32Z",
-      "action": "created branch",
-      "message": "fix/web-demo-wasm-bindgen"
+      "createdAt": "2026-12-25T22:07:53Z",
+      "message": "Pushed commits"
     }
   ],
   "topRepositories": [
@@ -134,49 +132,10 @@
     }
   ],
   "contributions": {
-    "totalContributions": 14332,
+    "totalContributions": 14798,
     "calendar": {
-      "totalContributions": 14332,
+      "totalContributions": 14798,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "contributionCount": 2,
-              "date": "2025-12-21",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 2,
-              "date": "2025-12-22",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-23",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 2,
-              "date": "2025-12-24",
-              "color": "#9be9a8"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-25",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-26",
-              "color": "#ebedf0"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-12-27",
-              "color": "#ebedf0"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -2199,14 +2158,23 @@
               "color": "#216e39"
             },
             {
-              "contributionCount": 29,
+              "contributionCount": 340,
               "date": "2026-12-26",
-              "color": "#9be9a8"
+              "color": "#30a14e"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 155,
+              "date": "2026-12-27",
+              "color": "#40c463"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-26T03:44:10.625Z"
+  "lastUpdated": "2026-12-27T03:17:25.672Z"
 }
