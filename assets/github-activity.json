@@ -10,64 +10,63 @@
   },
   "recentActivity": [
     {
-      "type": "PushEvent",
-      "repo": "SuperNSH/skia",
-      "createdAt": "2026-12-26T10:35:35Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-26T17:22:55Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-26T09:55:50Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T08:17:08Z",
-      "action": "created branch",
-      "message": "perf/speedups-effort-m"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T00:30:53Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-26T00:14:08Z",
-      "message": "Pushed commits"
-    },
-    {
       "type": "DeleteEvent",
-      "repo": "SuperNSH/skia",
-      "createdAt": "2026-12-26T12:17:33Z"
-    },
-    {
-      "type": "PushEvent",
       "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-25T19:09:59Z",
-      "message": "Pushed commits"
+      "createdAt": "2026-12-26T16:11:40Z"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-25T19:02:07Z",
+      "repo": "SuperNSH/query",
+      "createdAt": "2026-12-27T19:02:28Z",
       "message": "Pushed commits"
     },
     {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/bluetooth",
+      "createdAt": "2026-12-28T03:34:29Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/camera",
+      "createdAt": "2026-12-28T03:10:56Z",
+      "action": "opened"
+    },
+    {
       "type": "PushEvent",
-      "repo": "SuperNSH/supermotion",
-      "createdAt": "2026-12-25T22:07:53Z",
+      "repo": "SuperNSH/purchases",
+      "createdAt": "2026-12-27T18:44:20Z",
       "message": "Pushed commits"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/background",
+      "createdAt": "2026-12-28T02:57:35Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/qr-code",
+      "createdAt": "2026-12-28T02:43:03Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/secure-storage",
+      "createdAt": "2026-12-28T02:39:23Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/share",
+      "createdAt": "2026-12-28T02:39:12Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/text-to-speech",
+      "createdAt": "2026-12-28T02:18:35Z",
+      "action": "merged"
     }
   ],
   "topRepositories": [
@@ -132,9 +131,9 @@
     }
   ],
   "contributions": {
-    "totalContributions": 14798,
+    "totalContributions": 15359,
     "calendar": {
-      "totalContributions": 14798,
+      "totalContributions": 15359,
       "weeks": [
         {
           "contributionDays": [
@@ -2167,8 +2166,13 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 155,
+              "contributionCount": 438,
               "date": "2026-12-27",
+              "color": "#30a14e"
+            },
+            {
+              "contributionCount": 284,
+              "date": "2026-12-28",
               "color": "#40c463"
             }
           ]
@@ -2176,5 +2180,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-27T03:17:25.672Z"
+  "lastUpdated": "2026-12-28T03:48:18.340Z"
 }
