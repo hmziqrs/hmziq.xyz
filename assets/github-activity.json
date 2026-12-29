@@ -10,66 +10,95 @@
   },
   "recentActivity": [
     {
-      "type": "DeleteEvent",
-      "repo": "SuperNSH/webgpu",
-      "createdAt": "2026-12-26T16:11:40Z"
-    },
-    {
       "type": "PushEvent",
-      "repo": "SuperNSH/query",
-      "createdAt": "2026-12-27T19:02:28Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/bluetooth",
-      "createdAt": "2026-12-28T03:34:29Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/camera",
-      "createdAt": "2026-12-28T03:10:56Z",
-      "action": "opened"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "SuperNSH/purchases",
-      "createdAt": "2026-12-27T18:44:20Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/background",
-      "createdAt": "2026-12-28T02:57:35Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/qr-code",
-      "createdAt": "2026-12-28T02:43:03Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/secure-storage",
-      "createdAt": "2026-12-28T02:39:23Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "SuperNSH/share",
-      "createdAt": "2026-12-28T02:39:12Z",
-      "action": "merged"
-    },
-    {
-      "type": "PullRequestEvent",
       "repo": "SuperNSH/text-to-speech",
-      "createdAt": "2026-12-28T02:18:35Z",
-      "action": "merged"
+      "createdAt": "2026-12-28T02:18:36Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/firebase",
+      "createdAt": "2026-12-28T03:59:46Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "DeleteEvent",
+      "repo": "SuperNSH/query",
+      "createdAt": "2026-12-27T19:02:37Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/share",
+      "createdAt": "2026-12-27T20:08:41Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/webgpu",
+      "createdAt": "2026-12-28T19:23:00Z",
+      "action": "created branch",
+      "message": "fix/onscreen-ios-install"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/starter",
+      "createdAt": "2026-12-28T19:22:55Z",
+      "action": "created branch",
+      "message": "fix/new-app-test"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/query",
+      "createdAt": "2026-12-27T16:18:04Z",
+      "action": "created branch",
+      "message": "fix/audit-1-rust-rest"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/camera",
+      "createdAt": "2026-12-27T16:16:11Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/camera",
+      "createdAt": "2026-12-27T19:24:42Z",
+      "message": "Pushed commits"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "SuperNSH/logging",
+      "createdAt": "2026-12-27T17:48:50Z",
+      "message": "Pushed commits"
     }
   ],
   "topRepositories": [
+    {
+      "name": "flutter-ui-designs",
+      "description": "Collection of UI designs built with Flutter, runs on any platform: mobile, web & desktop.",
+      "language": "Dart",
+      "stars": 330,
+      "url": "https://github.com/hmziqrs/flutter-ui-designs",
+      "topics": [
+        "animations",
+        "cross-platform",
+        "dart",
+        "desktop-app",
+        "flutter",
+        "flutter-animations",
+        "flutter-app",
+        "flutter-apps",
+        "flutter-design",
+        "flutter-desktop",
+        "flutter-examples",
+        "flutter-web",
+        "offline-first",
+        "parallax",
+        "parallax-scrolling",
+        "ui-design",
+        "web-application"
+      ]
+    },
     {
       "name": "nsh-showcases",
       "description": "NSH Showcases",
@@ -120,20 +149,12 @@
       "stars": 0,
       "url": "https://github.com/hmziqrs/LLM-tesing",
       "topics": []
-    },
-    {
-      "name": "diff",
-      "description": "Frozen before/after showcase for the hmziq brand rewrite (diff.hmziq.rs)",
-      "language": "TypeScript",
-      "stars": 0,
-      "url": "https://github.com/hmziqrs/diff",
-      "topics": []
     }
   ],
   "contributions": {
-    "totalContributions": 15359,
+    "totalContributions": 15799,
     "calendar": {
-      "totalContributions": 15359,
+      "totalContributions": 15799,
       "weeks": [
         {
           "contributionDays": [
@@ -891,7 +912,7 @@
             {
               "contributionCount": 304,
               "date": "2026-05-12",
-              "color": "#30a14e"
+              "color": "#40c463"
             },
             {
               "contributionCount": 147,
@@ -906,7 +927,7 @@
             {
               "contributionCount": 302,
               "date": "2026-05-15",
-              "color": "#30a14e"
+              "color": "#40c463"
             },
             {
               "contributionCount": 106,
@@ -1476,7 +1497,7 @@
             {
               "contributionCount": 311,
               "date": "2026-08-25",
-              "color": "#30a14e"
+              "color": "#40c463"
             },
             {
               "contributionCount": 265,
@@ -2149,7 +2170,7 @@
             {
               "contributionCount": 306,
               "date": "2026-12-24",
-              "color": "#30a14e"
+              "color": "#40c463"
             },
             {
               "contributionCount": 600,
@@ -2166,19 +2187,24 @@
         {
           "contributionDays": [
             {
-              "contributionCount": 438,
+              "contributionCount": 499,
               "date": "2026-12-27",
-              "color": "#30a14e"
+              "color": "#216e39"
             },
             {
-              "contributionCount": 284,
+              "contributionCount": 647,
               "date": "2026-12-28",
-              "color": "#40c463"
+              "color": "#216e39"
+            },
+            {
+              "contributionCount": 16,
+              "date": "2026-12-29",
+              "color": "#9be9a8"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-28T03:48:18.340Z"
+  "lastUpdated": "2026-12-29T05:12:36.933Z"
 }
