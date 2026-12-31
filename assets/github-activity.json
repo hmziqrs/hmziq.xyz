@@ -4,69 +4,71 @@
     "name": "hmziq",
     "avatarUrl": "https://avatars.githubusercontent.com/u/6891214?v=4",
     "bio": null,
-    "followers": 104,
+    "followers": 105,
     "publicRepos": 90,
     "profileUrl": "https://github.com/hmziqrs"
   },
   "recentActivity": [
     {
-      "type": "DeleteEvent",
-      "repo": "freeoxide/gpui-starter",
-      "createdAt": "2026-12-29T20:20:12Z"
-    },
-    {
       "type": "PushEvent",
-      "repo": "hmziqrs/blog",
-      "createdAt": "2026-12-29T20:20:06Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "freeoxide/gpui-starter",
-      "createdAt": "2026-12-29T20:19:54Z",
-      "message": "Pushed commits"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "hmziqrs/blog",
-      "createdAt": "2026-12-29T20:58:55Z",
+      "repo": "SuperNSH/logging",
+      "createdAt": "2026-12-30T08:55:09Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
       "repo": "SuperNSH/query",
-      "createdAt": "2026-12-30T02:51:01Z",
+      "createdAt": "2026-12-30T02:43:48Z",
       "message": "Pushed commits"
     },
     {
       "type": "PushEvent",
-      "repo": "SuperNSH/query",
-      "createdAt": "2026-12-30T02:41:16Z",
+      "repo": "freeoxide/gpui-query",
+      "createdAt": "2026-12-30T02:43:40Z",
       "message": "Pushed commits"
     },
     {
-      "type": "PushEvent",
-      "repo": "freeoxide/gpui-form",
-      "createdAt": "2026-12-30T01:34:31Z",
-      "message": "Pushed commits"
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-31T03:14:34Z",
+      "action": "merged"
     },
     {
-      "type": "PushEvent",
-      "repo": "SuperNSH/query",
-      "createdAt": "2026-12-30T02:39:40Z",
-      "message": "Pushed commits"
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-31T03:11:22Z",
+      "action": "opened"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-31T02:44:42Z",
+      "action": "merged"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "SuperNSH/supermotion",
+      "createdAt": "2026-12-31T02:43:42Z",
+      "action": "merged"
     },
     {
       "type": "CreateEvent",
-      "repo": "freeoxide/gpui-starter",
-      "createdAt": "2026-12-29T19:34:39Z",
+      "repo": "SuperNSH/background",
+      "createdAt": "2026-12-30T08:11:29Z",
       "action": "created branch",
-      "message": "chore/streamline"
+      "message": "feat/web-backend"
+    },
+    {
+      "type": "CreateEvent",
+      "repo": "SuperNSH/native-deps",
+      "createdAt": "2026-12-30T08:11:20Z",
+      "action": "created branch",
+      "message": "feat/npm-assets"
     },
     {
       "type": "PushEvent",
-      "repo": "freeoxide/gpui-starter",
-      "createdAt": "2026-12-29T20:20:02Z",
+      "repo": "hmziqrs/claude-multi",
+      "createdAt": "2026-12-29T21:15:41Z",
       "message": "Pushed commits"
     }
   ],
@@ -150,9 +152,9 @@
     }
   ],
   "contributions": {
-    "totalContributions": 16252,
+    "totalContributions": 16536,
     "calendar": {
-      "totalContributions": 16252,
+      "totalContributions": 16536,
       "weeks": [
         {
           "contributionDays": [
@@ -2200,14 +2202,19 @@
               "color": "#9be9a8"
             },
             {
-              "contributionCount": 330,
+              "contributionCount": 567,
               "date": "2026-12-30",
-              "color": "#30a14e"
+              "color": "#216e39"
+            },
+            {
+              "contributionCount": 47,
+              "date": "2026-12-31",
+              "color": "#9be9a8"
             }
           ]
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-30T04:01:26.623Z"
+  "lastUpdated": "2026-12-31T04:12:51.842Z"
 }
